@@ -1,0 +1,140 @@
+
+/* CSS Color Variables */
+:root {
+  --bg-color: #f0efea;
+  --card-bg: #30302e;
+  --button-bg: #5e5d59;
+  --input-bg: #2a2a2a;
+
+  --text-primary: #ffffff;
+  --text-secondary: #5e5d59;
+  --text-dark: #000000;
+}
+
+/* Reset */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-color);
+}
+
+.playfair {
+  font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.dm_sans {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+button {
+  border: none;
+  outline: none;
+  border-radius: 9.6px;
+  color: var(--text-primary);
+  width: 80%;
+  padding: 1rem 2rem;
+  margin: 0.3rem 0rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.navbar {
+  margin: 2rem 2rem;
+}
+
+.logo {
+  width: 10rem;
+  height: 40px;
+}
+
+.container {
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+}
+
+.left_section {
+  height: fit-content;
+  width: 50%;
+}
+
+.tagline {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.main_tagline {
+  font-size: 4rem;
+}
+
+.quote {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+}
+
+.login_options {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: var(--card-bg);
+  padding: 1rem;
+  margin: 2rem 8rem;
+  padding-top: 3rem;
+  border-radius: 9.6px;
+}
+
+.google_btn,
+.apple_btn {
+  background-color: var(--button-bg);
+}
+
+.or_option {
+  background-color: var(--card-bg);
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.input_email {
+  width: 80%;
+  border: none;
+  outline: none;
+  padding: 1rem 2rem;
+  margin: 0.3rem 0rem;
+  border-radius: 9.6px;
+  background-color: var(--input-bg);
+  color: var(--text-secondary);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.email_btn {
+  color: var(--text-dark);
+}
+
+.right_section {
+  height: 80vh;
+  width: 30%;
+}
+
+video {
+  height: 100%;
+  width: 100%;
+  border-radius: 2rem;
+  object-fit: cover;
+  display: block;
+  outline: none;
+}
